@@ -1,0 +1,22 @@
+# Python
+*.pyc
+__pycache__/
+*.pyo
+
+# Build
+*.spec
+build/
+dist/
+
+# Logs
+logs/
+restart-log.txt
+
+# IDE
+.idea/
+.vscode/
+
+# Environment
+.env
+venv/
+.venv/
